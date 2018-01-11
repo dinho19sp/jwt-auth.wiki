@@ -39,3 +39,4 @@ run the command for create the secret key for jwt.
 
 if go succes, it's show the message `jwt-auth secret [lhndkfbbhBthrtPkV5zBr0A5OoqWJQb] set successfully.
 `
+for more information go this [ site](https://rafaell-lycan.com/2016/construindo-restful-api-laravel-parte-3/)
